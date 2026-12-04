@@ -15,6 +15,10 @@ Canvas-generated graphics · SQLite persistence · Slash-command setup · Prefix
 
 </div>
 
+ <p align="center">
+  <img src="./bnner.jpg" alt="random.exe — Pull the feed. Own the file." width="100%">
+</p>
+
 ---
 
 ## ✨ Features
